@@ -83,6 +83,7 @@ Skills and workflows for code review, bug fixing, refactoring, tests, docs, migr
 | [Anthropic Skills Repository](https://github.com/anthropics/skills) | Claude / Claude Code | Skill Collection | Recommended | `examples`, `pdf`, `docx`, `xlsx`, `pptx`, `skill-patterns` |
 | [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) | Cursor | Collection | Promising | `cursor`, `rules`, `frameworks`, `templates` |
 | [Codex AGENTS.md Guide](https://developers.openai.com/codex/guides/agents-md) | Codex | Instruction Guide | Recommended | `agents-md`, `codex`, `project-context`, `instruction-precedence` |
+| [CODEX//FORGE](https://github.com/Jeevan-0508/codex-forge) | Codex | Skill Collection | Experimental | `codex`, `agent-skills`, `installation-safety`, `license-provenance`, `cross-platform` |
 | [Continue Custom Slash Commands](https://docs.continue.dev/customize/deep-dives/slash-commands) | Continue / VS Code / JetBrains | Workflow Recipe | Promising | `slash-commands`, `continue`, `workflow`, `instructions` |
 | [Cursor Rules](https://cursor.com/docs/rules) | Cursor | Instruction Guide | Recommended | `cursor`, `rules`, `mdc`, `project-instructions` |
 | [Gemini CLI GEMINI.md](https://geminicli.com/docs/cli/gemini-md/) | Gemini CLI | Instruction Guide | Recommended | `gemini`, `gemini-md`, `context`, `imports` |
@@ -238,6 +239,7 @@ Skill evaluation, regression checks, benchmark loops, review gates, and quality 
 | Skill | Platform | Type | Maturity | Tags |
 |---|---|---|---|---|
 | [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | Claude / Claude Code / General Agent Skills | Prompt Pattern | Recommended | `claude`, `prompt-patterns`, `instructions`, `examples` |
+| [CODEX//FORGE](https://github.com/Jeevan-0508/codex-forge) | Codex | Skill Collection | Experimental | `codex`, `agent-skills`, `installation-safety`, `license-provenance`, `cross-platform` |
 | [DSPy](https://github.com/stanfordnlp/dspy) | General Agent Skills | Evaluation Framework | Recommended | `optimization`, `evals`, `prompt-programming`, `pipelines` |
 | [Giskard LLM Scan](https://github.com/Giskard-AI/giskard-oss) | General Agent Skills | Safety Tool | Promising | `llm-security`, `testing`, `scan`, `risk` |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | General Agent Skills | Safety Tool | Promising | `guardrails`, `validation`, `structured-output`, `safety` |
@@ -256,6 +258,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 | Skill | Platform | Type | Maturity | Tags |
 |---|---|---|---|---|
 | [Anthropic Computer Use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | Claude | Tool Use Recipe | Promising | `computer-use`, `automation`, `screenshots`, `human-approval` |
+| [CODEX//FORGE](https://github.com/Jeevan-0508/codex-forge) | Codex | Skill Collection | Experimental | `codex`, `agent-skills`, `installation-safety`, `license-provenance`, `cross-platform` |
 | [Giskard LLM Scan](https://github.com/Giskard-AI/giskard-oss) | General Agent Skills | Safety Tool | Promising | `llm-security`, `testing`, `scan`, `risk` |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | General Agent Skills | Safety Tool | Promising | `guardrails`, `validation`, `structured-output`, `safety` |
 | [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_ai) | General Agent Skills | Evaluation Tool | Promising | `evals`, `agent-evaluation`, `tool-use`, `safety` |
@@ -295,6 +298,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 
 - [AGENTS.md](https://agents.md/) - A simple open format for giving coding agents project context, setup commands, conventions, and operational constraints. Why awesome: The most portable project-instruction format for coding agents, easy to version and review.
 - [Codex AGENTS.md Guide](https://developers.openai.com/codex/guides/agents-md) - Official Codex guidance for instruction discovery, precedence, global AGENTS.md files, project files, and overrides. Why awesome: Useful when teams need predictable instruction layering across global and project scopes.
+- [CODEX//FORGE](https://github.com/Jeevan-0508/codex-forge) - Evidence-gated Codex skill ports with safe installation, license provenance, cross-platform verification, and offline demos. Why awesome: It treats skill installation as a reviewable supply-chain boundary with manifests, hashes, license evidence, safe paths, dry-runs, rollback, and reproducible local demos.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 - [OpenAI Codex Agent Skills](https://developers.openai.com/codex/skills) - Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets. Why awesome: The clearest starting point for writing Codex-native skills that are discoverable, scoped, and reusable.
 - [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) - Codex documentation for configuring MCP servers and tool access. Why awesome: Shows how MCP fits into Codex workflows without inventing a custom integration layer.
