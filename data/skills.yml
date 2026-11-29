@@ -17,6 +17,23 @@ skills:
     safety_notes: "Keep descriptions narrow and document tool permissions."
     featured: true
 
+  - name: "CODEX//FORGE"
+    url: "https://github.com/Jeevan-0508/codex-forge"
+    description: "Evidence-gated Codex skill ports with safe installation, license provenance, cross-platform verification, and offline demos."
+    platform: ["Codex"]
+    category: ["AI Coding", "Safety & Security", "Evaluation & Testing"]
+    tags: ["codex", "agent-skills", "installation-safety", "license-provenance", "cross-platform"]
+    maturity: "experimental"
+    license: "MIT"
+    maintained: true
+    install: "Clone the repository and use packages/cli/cli.mjs to inspect, dry-run, install, verify, and uninstall a port."
+    why_awesome: "It treats skill installation as a reviewable supply-chain boundary with manifests, hashes, license evidence, safe paths, dry-runs, rollback, and reproducible local demos."
+    type: "Skill Collection"
+    input: "A selected Codex port and a local fixture."
+    output: "An isolated, hash-validated Codex skill installation and local evidence report."
+    tools: ["Codex", "Node.js"]
+    safety_notes: "Use a unique temporary CODEX_SKILL_ROOT for evaluation; review license evidence and keep external writes disabled by default."
+
   - name: "Anthropic Agent Skills"
     url: "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview"
     description: "Official Claude documentation for pre-built and custom Agent Skills across Claude products and the API."
